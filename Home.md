@@ -11,6 +11,11 @@ fabrique un robot pilote le avec ton pouce participe au grand Prix Anumby 2025 !
 
 # Test sous Linux
 
+Essai sous Linux réalisé avant la compétition pour avoir une deuxième installation indépendante avec le PC et un module esp
+
+![image](https://github.com/user-attachments/assets/7ad44010-8ba6-43ea-85f0-9e2f2f696a7e)
+
+
 ## sur PC
 
 ![image](https://github.com/user-attachments/assets/d6e8e22a-a804-4647-92c1-f777c5996296)
