@@ -21,6 +21,8 @@ Essai sous Linux réalisé avant la compétition pour avoir une deuxième instal
 
 ## sur PC
 
+voici ce que j'ai obtenu sur Linux lorsque l'installation est terminée
+
 ![image](https://github.com/user-attachments/assets/d6e8e22a-a804-4647-92c1-f777c5996296)
 
 J'ai lancé sous Linux le logiciel de contrôle "master"
