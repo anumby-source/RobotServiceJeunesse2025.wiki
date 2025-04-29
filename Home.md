@@ -9,6 +9,9 @@ Avec l'association Anumby à l'Espace Jeunesse de Bures sur Yvette
 
 fabrique un robot pilote le avec ton pouce participe au grand Prix Anumby 2025 !
 
+![image](https://github.com/user-attachments/assets/e2c921e9-780a-43c5-875d-c2973bcba52e)
+
+
 # Test sous Linux
 
 Essai sous Linux réalisé avant la compétition pour avoir une deuxième installation indépendante sur le PC le logiciel "master" et sur un module esp la programmation de la "base" entourée du cercle rouge.
