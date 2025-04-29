@@ -19,13 +19,23 @@ J'ai lancé sous Linux le logiciel de contrôle "master"
 
 > python3 master.py
 
+le logiciel a besoin de la librairie matplotlib
+
 sudo apt-get install python3-matplotlib
+
+Sur certains Linux, matplotlib doit être mise à jour : lancer la commande
 
 pip3 install --upgrade matplotlib
 
-sudo apt-get install python3-matplotlib
+
+## sur un esp32 mini
 
 ![image](https://github.com/user-attachments/assets/166b5c34-a196-470b-85b0-cefddc34c51a)
+
+si le module n'est pas branché
+
+![image](https://github.com/user-attachments/assets/7f7f2d12-23a9-4e17-923b-93b5d4b498d4)
+
 
 # Préparation 
 
