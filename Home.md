@@ -11,6 +11,18 @@ fabrique un robot pilote le avec ton pouce participe au grand Prix Anumby 2025 !
 
 # Test sous Linux
 
+## sur PC
+
+![image](https://github.com/user-attachments/assets/d6e8e22a-a804-4647-92c1-f777c5996296)
+
+J'ai lancé sous Linux le logiciel de contrôle "master"
+
+> python3 master.py
+
+sudo apt-get install python3-matplotlib
+
+pip3 install --upgrade matplotlib
+
 sudo apt-get install python3-matplotlib
 
 ![image](https://github.com/user-attachments/assets/166b5c34-a196-470b-85b0-cefddc34c51a)
