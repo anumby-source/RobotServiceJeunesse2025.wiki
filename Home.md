@@ -36,6 +36,11 @@ si le module n'est pas branché
 
 ![image](https://github.com/user-attachments/assets/7f7f2d12-23a9-4e17-923b-93b5d4b498d4)
 
+Je recommande de copier sur un répertoire l'ensemble des programmes
+
+
+![image](https://github.com/user-attachments/assets/da206674-34bd-44e6-a739-10d77cf9a820)
+
 
 # Préparation 
 
