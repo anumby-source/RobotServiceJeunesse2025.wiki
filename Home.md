@@ -1,3 +1,22 @@
+
+# Réalisation
+
+https://github.com/arnaudrco/visio/wiki/Animations-2025#vendredi-25-avril-2025--comp%C3%A9tition-de-robotique
+
+Vendredi 25 avril 2025 : Compétition de robotique
+
+Avec l'association Anumby à l'Espace Jeunesse de Bures sur Yvette
+
+fabrique un robot pilote le avec ton pouce participe au grand Prix Anumby 2025 !
+
+# Test sous Linux
+
+sudo apt-get install python3-matplotlib
+
+![image](https://github.com/user-attachments/assets/166b5c34-a196-470b-85b0-cefddc34c51a)
+
+# Préparation 
+
 Préparation des boites des kits pour assembler les robots avec Lucas
 
 ![image](https://github.com/anumby-source/RobotServiceJeunesse2025/blob/main/Arnaud/pr%C3%A9paration.jpeg)
