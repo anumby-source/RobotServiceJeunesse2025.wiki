@@ -1,3 +1,13 @@
+# Robot final
+
+## la voiture
+
+<img width="675" height="513" alt="image" src="https://github.com/user-attachments/assets/16e60cb0-399f-44ae-b3c2-f6cef85bda3f" />
+
+
+## télécommande miniature
+
+<img width="373" height="293" alt="image" src="https://github.com/user-attachments/assets/8846eba3-4edf-4159-9dbe-1d5ad3910a53" />
 
 # Réalisation
 
